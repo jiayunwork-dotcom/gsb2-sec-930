@@ -1,0 +1,4 @@
+{
+  "lines": {"ready":"Prêt", "develop":"Développer", "expose":"Commencer", "turn":"Retourner", "done":"Arrêter", "wash":"Rincer"},
+  "recorded": ["Rincer", "Retourner"]
+}

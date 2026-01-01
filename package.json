@@ -1,0 +1,18 @@
+{
+  "name": "darkroom-bells",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite",
+    "preview": "vite preview",
+    "cues": "node scripts/cues.mjs",
+    "booth": "node scripts/booth.mjs",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "vite": "8.4.2",
+    "@jridgewell/trace-mapping": "0.3.31"
+  }
+}

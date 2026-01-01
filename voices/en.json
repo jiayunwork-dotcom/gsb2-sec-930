@@ -1,0 +1,4 @@
+{
+  "lines": {"ready":"Ready", "develop":"Start", "expose":"Start", "turn":"Turn", "done":"Stop", "wash":"Rinse", "soak":"Soak"},
+  "recorded": ["Ready"]
+}
